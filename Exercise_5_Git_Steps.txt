@@ -1,0 +1,47 @@
+EXERCISE 5: Git and a commit message drafted by Copilot
+=======================================================
+Type these in the VS Code terminal, inside the Day29_Practice folder.
+
+Once per computer, tell Git your name and email (they are written into every commit):
+    git config --global user.name "Your Name"
+    git config --global user.email "you@example.com"
+
+Step 1. Check that Git is installed:
+    git --version
+    Expected: git version 2.x, for example: git version 2.56.1.windows.1
+
+Step 2. Start a repository in this folder:
+    git init
+    Expected: Initialized empty Git repository in ...Day29_Practice/.git/
+
+Step 3. Open the file .gitignore. It tells Git to ignore .venv/, output/ and __pycache__/.
+
+Step 4. Stage every file and make the first commit:
+    git add .
+    In VS Code open the Source Control view (Ctrl+Shift+G). The files are listed under
+    "Staged Changes". Click the sparkle icon "Generate Commit Message" next to the
+    message box. Read the draft and edit it until it is true and short. Click Commit.
+    Without Copilot, type a message yourself, or run:
+        git commit -m "Add Day 29 practice files"
+
+Step 5. Make one more change (after Exercise 4 is fixed): add this test at the end of
+    test_exercise_4.py, indented by four spaces like the other tests, and save:
+        def test_two_lines_twenty_percent(self):
+            self.assertEqual(discounted_total([(2, 500), (1, 1000)], 20), 1600.0)
+    Run:  python -m unittest -v test_exercise_4
+    Expected:
+    #   Ran 4 tests
+    #   OK
+    In Source Control, click + next to test_exercise_4.py to stage it, generate a message
+    again, edit it, Commit. Without Copilot:
+        git add test_exercise_4.py
+        git commit -m "Add a test for a 20 percent discount on two lines"
+
+Step 6. Look at the history:
+    git log --oneline
+    Expected: 2 lines, newest first. Each line is a short code (the commit id) and its message.
+    git status
+    Expected: nothing to commit, working tree clean
+
+Optional (your portfolio on GitHub): Source Control > Publish Branch > sign in to GitHub >
+choose a private or public repository. Never publish passwords, keys or company code.

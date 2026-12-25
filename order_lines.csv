@@ -1,0 +1,11 @@
+order_id,city,product,qty,price,status
+3001,Chennai,Kettle,1,1000,Delivered
+3001,Chennai,Mug,2,200,Delivered
+3002,Bengaluru,Rice,2,500,Delivered
+3003,Chennai,Tea,5,100,Cancelled
+3004,Hyderabad,Lamp,1,800,Delivered
+3005,Bengaluru,Kettle,1,1000,Returned
+3006,Hyderabad,Mug,4,200,Shipped
+3006,Hyderabad,Tea,3,100,Shipped
+3007,Chennai,Rice,2,500,Delivered
+3008,Bengaluru,Lamp,1,800,Delivered
