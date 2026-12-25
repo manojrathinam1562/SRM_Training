@@ -20,6 +20,10 @@ is enough). There are no Python packages to install today.
    4  Exercise_4_Buggy_Discount.py  find and fix two bugs
       check:  python -m unittest -v test_exercise_4
    5  Exercise_5_Git_Steps.txt      Git commands and a commit message drafted by Copilot
+    6  Exercise_6_Test_Generation.py ask Copilot to create tests for working code
+         check:  python -m unittest -v test_exercise_6
+    7  Exercise_7_Safe_Username.py  find edge cases and implement validation
+         check:  python -m unittest -v test_exercise_7
 6. Each exercise file lists suggested prompts. Copilot answers differently each time:
    read every answer, then let the tests decide whether it is correct.
 
@@ -27,6 +31,8 @@ Planned results BEFORE you change anything:
    test_exercise_1   FAILED (errors=6)     the three functions are not written yet
    test_exercise_2   OK                    the legacy report works; keep it that way
    test_exercise_4   FAILED (failures=2)   two bugs for you to find
+   test_exercise_6   FAILED (error=1)     replace the placeholder with Copilot-generated tests
+   test_exercise_7   FAILED (errors=5)    implement the username validation rules
 
 No Copilot (no account, no internet, or blocked by your network)? Do the same
 exercises by hand: the tests tell you when you are right.
