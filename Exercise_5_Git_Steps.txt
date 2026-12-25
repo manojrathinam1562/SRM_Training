@@ -43,5 +43,11 @@ Step 6. Look at the history:
     git status
     Expected: nothing to commit, working tree clean
 
+CONTINUE WITH THE OPTIONAL EXERCISES
+==================================
+Exercise 6 is in Exercise_6_Test_Generation.py. It teaches Copilot to generate tests
+for code that already works. Exercise 7 is in Exercise_7_Safe_Username.py. It teaches
+Copilot-assisted validation and security-minded edge-case review.
+
 Optional (your portfolio on GitHub): Source Control > Publish Branch > sign in to GitHub >
 choose a private or public repository. Never publish passwords, keys or company code.
